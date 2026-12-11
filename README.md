@@ -32,6 +32,3 @@ cd src
 javac *.java
 java Main
 ```
-
-## Auteur
-Ton Nom - LIC Learning, cours POO Java
